@@ -1,0 +1,41 @@
+
+body{
+    background-color: deeppink !important;
+}
+
+.card-body{
+    background-color: cadetblue !important;
+    color : black !important;
+}
+
+#spinner {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.85);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.highlight-card {
+    animation: cardHighlightFade 4s ease-in-out;
+}
+
+@keyframes cardHighlightFade {
+    0% { box-shadow: 0 0 20px rgba(255, 193, 7, 0.8); border-color: #ffc107; }
+    100% { box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075); border-color: rgba(0,0,0,.125); }
+}
+
+.album-card-title {
+    display: -webkit-box;
+    /* -webkit-line-clamp: 2; */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 3rem; 
+    
+}
